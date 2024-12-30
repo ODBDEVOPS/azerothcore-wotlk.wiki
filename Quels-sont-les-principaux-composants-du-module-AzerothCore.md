@@ -15,6 +15,17 @@
 # Intégration
 * Les modules utilisent la structure modulaire d'AzerothCore pour étendre les fonctionnalités du jeu sans modifier directement le core, ce qui facilite la maintenance et les mises à jour[2](https://www.azerothcore.org/wiki/the-modular-structure).
 
+# Quels types de modules peuvent être ajoutés à AzerothCore
+AzerothCore permet d'ajouter plusieurs types de modules pour étendre les fonctionnalités du jeu sans modifier directement le cœur du serveur. Les principaux types de modules pouvant être ajoutés sont :
+1. 1. Modules de scripts : Ces modules utilisent les "script hooks" pour ajouter ou modifier des fonctionnalités du jeu. Ils peuvent interagir avec le serveur dès son initialisation[1](https://www.azerothcore.org/wiki/the-modular-structure).
+1. 1. Modules de configuration : Ils permettent d'ajouter des fichiers de configuration personnalisés (*.conf) qui seront chargés au démarrage du serveur[1](https://www.azerothcore.org/wiki/the-modular-structure).
+1. 1. Modules d'interaction avec la base de données : Ces modules peuvent exécuter automatiquement du code SQL lors de l'installation ou de la désinstallation, par exemple pour ajouter ou supprimer des tables dans la base de données[1](https://www.azerothcore.org/wiki/the-modular-structure).
+1. 1. Modules de collection : Comme "ALL THE THINGS", qui permet de suivre la progression des collections de joueurs (donjons, raids, montures, transmogrification, etc.)[2](https://wallgaming.com/guide-les-addons-indispensables-pour-wow-shadowlands/).
+1. 1. Modules d'optimisation de gameplay : Par exemple, "Azeroth Auto Pilot" qui guide les joueurs pour monter en niveau rapidement[2](https://wallgaming.com/guide-les-addons-indispensables-pour-wow-shadowlands/).
+1. 1. Modules de gestion de personnages : Tels que "Altoholic-Retail" qui offre une vue d'ensemble sur tous les personnages d'un compte[2](https://wallgaming.com/guide-les-addons-indispensables-pour-wow-shadowlands/).
+1. 1. Modules d'interface utilisateur : Comme "Bagnon" qui améliore la gestion de l'inventaire[2](https://wallgaming.com/guide-les-addons-indispensables-pour-wow-shadowlands/).
+1. 1. Modules de farming : "FarmIt" et "GatherMate2" sont des exemples qui facilitent la récolte de ressources[2](https://wallgaming.com/guide-les-addons-indispensables-pour-wow-shadowlands/).
+Ces modules peuvent être développés en utilisant la structure modulaire d'AzerothCore, ce qui permet de maintenir un cœur propre et facile à mettre à jour[1](https://www.azerothcore.org/wiki/the-modular-structure)[3](https://www.azerothcore.org/wiki/create-a-module).
 
 
 
